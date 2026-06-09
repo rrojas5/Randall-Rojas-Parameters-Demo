@@ -1,0 +1,6 @@
+﻿Build started at 4:26 PM...
+1>------ Build started: Project: Randall Rojas Parameters Demo, Configuration: Debug Any CPU ------
+1>  Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>  Randall Rojas Parameters Demo -> C:\Users\thevi\source\repos\Randall Rojas Parameters Demo\Randall Rojas Parameters Demo\bin\Debug\net10.0\Randall Rojas Parameters Demo.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 4:26 PM and took 09.577 seconds ==========
